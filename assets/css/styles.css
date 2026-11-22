@@ -527,7 +527,8 @@ body.homepage-shell {
     position: absolute;
     top: 0;
     bottom: 0;
-    width: 50%;
+    /* Overlap the cover halves to prevent a subpixel seam in Safari. */
+    width: calc(50% + 1px);
     background: var(--primary-color);
     z-index: 0;
     transition: transform 0.9s ease;
