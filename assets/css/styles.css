@@ -485,9 +485,15 @@ p {
     border: 0;
 }
 
-.homepage-shell {
+body.homepage-shell {
     height: 100vh;
+    height: 100dvh;
+    padding-top: var(--nav-height);
     overflow: hidden;
+}
+
+.homepage-shell:not(.home-entered) {
+    background-color: var(--primary-color);
 }
 
 .homepage-shell .topnav {
@@ -497,7 +503,7 @@ p {
 .homepage-main {
     position: relative;
     height: calc(100vh - var(--nav-height) - var(--footer-height));
-    margin-top: var(--nav-height);
+    height: calc(100dvh - var(--nav-height) - var(--footer-height));
 }
 
 .home-cover {
@@ -506,6 +512,8 @@ p {
     right: 0;
     left: 0;
     height: calc(100vh - var(--footer-height));
+    height: calc(100dvh - var(--footer-height));
+    min-height: 100dvh;
     z-index: 900;
     overflow: hidden;
     background: transparent;
@@ -519,7 +527,8 @@ p {
     position: absolute;
     top: 0;
     bottom: 0;
-    width: 50%;
+    /* Overlap the cover halves to prevent a subpixel seam in Safari. */
+    width: calc(50% + 1px);
     background: var(--primary-color);
     z-index: 0;
     transition: transform 0.9s ease;
