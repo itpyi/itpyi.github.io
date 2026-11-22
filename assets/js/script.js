@@ -2,7 +2,7 @@
 document.addEventListener('click', e => {
     if (e.target.closest('#mobileToggle')) {
         document.getElementById('navLinks')?.classList.toggle('active');
-    } else if (e.target.closest('.nav-links a')) {
+    } else {
         document.getElementById('navLinks')?.classList.remove('active');
     }
 });
