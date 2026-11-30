@@ -619,6 +619,16 @@ a.paper{text-decoration:none}
 .escfig figcaption{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;font-size:26px;color:var(--muted)}
 .imgswap img.over{position:absolute;left:0;top:0}
 .section .authors{margin-top:22px;font-size:32px;color:var(--ink)}
+
+/* QR codes: slides on the title page; paper, code and slides on the last page */
+.title .thead{display:flex;justify-content:space-between;align-items:center;gap:48px}
+.title .tqr{width:135px;height:135px;flex:none;display:block;align-self:flex-end;margin-bottom:14px}  /* cap top of line 1 to baseline of line 2 */
+.qrs figcaption{font-size:22px;color:var(--muted);line-height:1}
+.handoff.qr3{grid-template-columns:1fr auto;align-items:end}
+.handoff.qr3 .to{display:block;font-size:44px;line-height:1.1;margin-bottom:14px}
+.qrs{display:flex;gap:28px}
+.qrs figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.qrs img{width:150px;height:150px;display:block;background:var(--paper);padding:8px}
 </style>
 </head>
 <body>
@@ -629,7 +639,7 @@ a.paper{text-decoration:none}
 <!-- P0 ─────────────── Title -->
 <section class="slide title" data-time="0:30">
   <div class="frame">
-    <h1>Magic state preparation and its classical simulation</h1>
+    <div class="thead"><h1>Magic state preparation and its classical simulation</h1><img class="tqr" src="assets/qr-slides-title.svg" alt="QR code: these slides online"></div>
     <div class="sep"></div>
     <p class="subtitle">Yifei Wang · Tsinghua University</p>
     <p class="occasion">30 November 2026 · IQOQI Innsbruck</p>
@@ -1114,9 +1124,14 @@ a.paper{text-decoration:none}
       <div class="sumcol" data-s="1"><h3>Magic state preparation</h3><p>Clifford gates are the easy part of fault tolerance. The <svg class="tm" xmlns="http://www.w3.org/2000/svg" viewBox="0 -657 658 657" style="width:0.684em;height:0.683em;vertical-align:0.000em" role="img" aria-label="T"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><path d="M628 484L658 657L121 657L80 484L112 484C156 593 167 618 278 618L335 618L236 131C217 40 203 30 119 30L113 0L398 0L404 30C319 30 307 40 326 131L425 618L482 618C593 618 597 593 597 484Z"></path></g></g></g></svg> gate is supplied by encoded magic states, prepared offline with postselection: distillation, code switching, cultivation.</p></div>
       <div class="sumcol" data-s="2"><h3>Simulating it</h3><p>Factories hide a code: many physical <svg class="tm" xmlns="http://www.w3.org/2000/svg" viewBox="0 -657 658 657" style="width:0.684em;height:0.683em;vertical-align:0.000em" role="img" aria-label="T"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><path d="M628 484L658 657L121 657L80 484L112 484C156 593 167 618 278 618L335 618L236 131C217 40 203 30 119 30L113 0L398 0L404 30C319 30 307 40 326 131L425 618L482 618C593 618 597 593 597 484Z"></path></g></g></g></svg> gates, little logical magic. Extract it by linear algebra; Pauli insertions only flip signs; ask for two numbers, not a state; decoders enter as insertions. Clifford-like cost for actual-<svg class="tm" xmlns="http://www.w3.org/2000/svg" viewBox="0 -657 658 657" style="width:0.684em;height:0.683em;vertical-align:0.000em" role="img" aria-label="T"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><path d="M628 484L658 657L121 657L80 484L112 484C156 593 167 618 278 618L335 618L236 131C217 40 203 30 119 30L113 0L398 0L404 30C319 30 307 40 326 131L425 618L482 618C593 618 597 593 597 484Z"></path></g></g></g></svg> factories.</p></div>
     </div>
-    <div class="handoff" style="margin-top:auto">
-      <span class="to">Thank you</span>
-      <p><a class="ext" href="https://github.com/itpyi/magna" target="_blank" rel="noopener"><b>github.com/itpyi/magna</b></a> · <a class="cite" href="https://arxiv.org/abs/2610.22315" target="_blank" rel="noopener">arXiv:2610.22315</a><br><span class="small muted">We thank Hong-Ye Hu, Kwok Ho Wan, Ainhoa Zapirain, Zikang Zhang and Tian-Gang Zhou for useful discussions.</span></p>
+    <div class="handoff qr3" style="margin-top:auto">
+      <div><span class="to">Thank you</span>
+      <p><a class="ext" href="https://github.com/itpyi/magna" target="_blank" rel="noopener"><b>github.com/itpyi/magna</b></a> · <a class="cite" href="https://arxiv.org/abs/2610.22315" target="_blank" rel="noopener">arXiv:2610.22315</a><br><span class="small muted">We thank Hong-Ye Hu, Kwok Ho Wan, Ainhoa Zapirain, Zikang Zhang and Tian-Gang Zhou for useful discussions.</span></p></div>
+      <div class="qrs">
+        <figure><img src="assets/qr-paper.svg" alt="QR code: paper on arXiv"><figcaption>paper</figcaption></figure>
+        <figure><img src="assets/qr-github.svg" alt="QR code: magna on GitHub"><figcaption>code</figcaption></figure>
+        <figure><img src="assets/qr-slides.svg" alt="QR code: these slides online"><figcaption>slides</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
