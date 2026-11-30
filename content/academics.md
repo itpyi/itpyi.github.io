@@ -49,13 +49,13 @@ My main interests today still follow the first thread: magic-state preparation. 
 
 IQOQI 因斯布鲁克 · 2026 年 11 月 30 日
 
-Slides: [HTML (recommended)](assets/talks/2026-11-30-iqoqi-innsbruck/index.html) · <a class="link-body" href="assets/talks/2026-11-30-iqoqi-innsbruck/slides.pdf" download="slides.pdf">PDF (download)</a>
+<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/slides.pdf" download="slides.pdf">PDF (download)</a></span>
 
 ### Magna: simulating magic state factories as cheaply as Clifford circuits
 
 柏林自由大学 · 2026 年 11 月 18 日
 
-Slides: [HTML (recommended)](assets/talks/2026-11-18-fu-berlin/index.html) · <a class="link-body" href="assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a>
+<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a></span>
 
 <!-- lang:en -->
 
@@ -63,13 +63,13 @@ Slides: [HTML (recommended)](assets/talks/2026-11-18-fu-berlin/index.html) · <a
 
 IQOQI Innsbruck · 30 November 2026
 
-Slides: [HTML (recommended)](assets/talks/2026-11-30-iqoqi-innsbruck/index.html) · <a class="link-body" href="assets/talks/2026-11-30-iqoqi-innsbruck/slides.pdf" download="slides.pdf">PDF (download)</a>
+<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/slides.pdf" download="slides.pdf">PDF (download)</a></span>
 
 ### Magna: simulating magic state factories as cheaply as Clifford circuits
 
 Freie Universität Berlin · 18 November 2026
 
-Slides: [HTML (recommended)](assets/talks/2026-11-18-fu-berlin/index.html) · <a class="link-body" href="assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a>
+<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a></span>
 
 <!-- section {layout: cards, title: {zh: 开源, en: Open Source}} -->
 <!-- lang:zh -->
