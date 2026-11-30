@@ -101,11 +101,12 @@ b,strong{font-weight:700}
 /* ---------- title slide (Metropolis title page) ---------- */
 .title .frame{justify-content:center;padding:0 120px;gap:0}
 .title h1{max-width:1600px}
-.title .subtitle{font-size:36px;color:var(--muted);margin-top:16px}
-.title .tfoot{position:absolute;left:120px;right:120px;bottom:64px;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding-top:22px}
+.title .subtitle{font-size:36px;color:var(--muted);margin:0}
+.title .tfoot{position:absolute;left:120px;right:120px;bottom:64px;display:flex}
 .title .tfoot .links{margin:0}
-.title .occasion{margin:0;font-size:30px;color:var(--ink)}
+.title .occasion{margin:6px 0 0;font-size:30px;color:var(--muted)}
 .title .sep{height:3px;background:var(--alert);margin:36px 0 30px}
+.title .agenda{margin-top:56px}
 .agenda{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;width:1100px}
 .agenda li{display:grid;grid-template-columns:48px 1fr auto;align-items:baseline;gap:16px}
 .agenda .num{font-size:28px;color:var(--muted)}
@@ -565,8 +566,9 @@ h3{font-size:35px}
 <section class="slide title" data-time="0:30">
   <div class="frame">
     <h1>Magna: simulating magic state factories as cheaply as Clifford circuits</h1>
-    <p class="subtitle">Yifei Wang · Yingfei Gu · Tsinghua University</p>
     <div class="sep"></div>
+    <p class="subtitle">Yifei Wang · Yingfei Gu · Tsinghua University</p>
+    <p class="occasion">18 November 2026 · Freie Universität Berlin</p>
     <ol class="agenda">
       <li><span class="num">1</span><div><b>Magic states and factories</b><span class="sub">teleportation, distillation, code switching, cultivation</span></div></li>
       <li><span class="num">2</span><div><b>A hidden code in every factory</b><span class="sub">two questions</span></div></li>
@@ -574,7 +576,7 @@ h3{font-size:35px}
       <li><span class="num">4</span><div><b>Use</b><span class="sub">faults, two numbers, nonlinear feedforward</span></div></li>
       <li><span class="num">5</span><div><b>Results</b><span class="sub">cultivation with actual <svg class="tm" xmlns="http://www.w3.org/2000/svg" viewBox="0 -657 658 657" style="width:0.684em;height:0.683em;vertical-align:0.000em" role="img" aria-label="T"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><path d="M628 484L658 657L121 657L80 484L112 484C156 593 167 618 278 618L335 618L236 131C217 40 203 30 119 30L113 0L398 0L404 30C319 30 307 40 326 131L425 618L482 618C593 618 597 593 597 484Z"></path></g></g></g></svg> gates</span></div></li>
     </ol>
-    <div class="tfoot"><p class="links"><b>github.com/itpyi/magna</b> · arXiv:2610.22315</p><p class="occasion">18 November 2026 · Freie Universität Berlin</p></div>
+    <div class="tfoot"><p class="links"><b>github.com/itpyi/magna</b> · arXiv:2610.22315</p></div>
   </div>
 </section>
 
