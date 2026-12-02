@@ -45,31 +45,23 @@ My main interests today still follow the first thread: magic-state preparation. 
 <!-- section {layout: cards, title: {zh: 学术报告, en: Talks}, id: talks} -->
 <!-- lang:zh -->
 
-### Magic state preparation and its classical simulation
+### [Magic state preparation and its classical simulation](talk-2026-11-30-iqoqi-innsbruck.html)
 
 IQOQI 因斯布鲁克 · 2026 年 11 月 30 日
 
-<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/slides.pdf" download="slides.pdf">PDF (download)</a></span>
-
-### Magna: simulating magic state factories as cheaply as Clifford circuits
+### [Magna: simulating magic state factories as cheaply as Clifford circuits](talk-2026-11-18-fu-berlin.html)
 
 柏林自由大学 · 2026 年 11 月 18 日
 
-<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a></span>
-
 <!-- lang:en -->
 
-### Magic state preparation and its classical simulation
+### [Magic state preparation and its classical simulation](talk-2026-11-30-iqoqi-innsbruck.html)
 
 IQOQI Innsbruck · 30 November 2026
 
-<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-30-iqoqi-innsbruck/slides.pdf" download="slides.pdf">PDF (download)</a></span>
-
-### Magna: simulating magic state factories as cheaply as Clifford circuits
+### [Magna: simulating magic state factories as cheaply as Clifford circuits](talk-2026-11-18-fu-berlin.html)
 
 Freie Universität Berlin · 18 November 2026
-
-<span class="list-links">Slides: <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/index.html">HTML (recommended)</a> <a class="list-link" href="assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a></span>
 
 <!-- section {layout: cards, title: {zh: 开源, en: Open Source}} -->
 <!-- lang:zh -->

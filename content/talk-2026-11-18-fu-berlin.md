@@ -1,0 +1,42 @@
+---
+title:
+  zh: "Magna: simulating magic state factories as cheaply as Clifford circuits"
+  en: "Magna: simulating magic state factories as cheaply as Clifford circuits"
+meta:
+  zh: 王逸飞于2026 年 11 月 18 日在柏林自由大学所作报告的信息与 Slides。
+  en: Talk details and slides for Wang Yifei's presentation at Freie Universität Berlin on 18 November 2026.
+subnav: {zh: 学术报告, en: Talk}
+section-class: cv-section
+---
+<!-- section {title: {zh: 报告信息, en: Talk details}} -->
+<!-- lang:zh -->
+[返回学术报告列表](academics.html#talks)
+
+### Magna: simulating magic state factories as cheaply as Clifford circuits
+
+- **日期**：2026 年 11 月 18 日
+- **时间**：16:00（当地时间）
+- **地点**：柏林自由大学
+- **邀请人**：Boren Gu
+- **访问课题组**：Jens Eisert 组
+
+### Slides
+
+- [HTML（推荐）](https://itpyi.site/assets/talks/2026-11-18-fu-berlin/index.html)
+- <a href="https://itpyi.site/assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF（下载）</a>
+
+<!-- lang:en -->
+[Back to talks](academics.html#talks)
+
+### Magna: simulating magic state factories as cheaply as Clifford circuits
+
+- **Date:** 18 November 2026
+- **Time:** 16:00 (local time)
+- **Location:** Freie Universität Berlin
+- **Host:** Boren Gu
+- **Research group visited:** Jens Eisert group
+
+### Slides
+
+- [HTML (recommended)](https://itpyi.site/assets/talks/2026-11-18-fu-berlin/index.html)
+- <a href="https://itpyi.site/assets/talks/2026-11-18-fu-berlin/slides.pdf" download="slides.pdf">PDF (download)</a>
