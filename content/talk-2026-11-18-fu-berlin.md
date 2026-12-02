@@ -16,7 +16,7 @@ section-class: cv-section
 
 - **日期**：2026 年 11 月 18 日
 - **时间**：16:00（当地时间）
-- **地点**：柏林自由大学
+- **地点**：柏林自由大学物理楼（Physikgebäude），Arnimallee 14, Berlin
 - **邀请人**：Boren Gu
 - **访问课题组**：Jens Eisert 组
 
@@ -32,7 +32,7 @@ section-class: cv-section
 
 - **Date:** 18 November 2026
 - **Time:** 16:00 (local time)
-- **Location:** Freie Universität Berlin
+- **Location:** Physics building (Physikgebäude), Freie Universität Berlin, Arnimallee 14, Berlin
 - **Host:** Boren Gu
 - **Research group visited:** Jens Eisert group
 
