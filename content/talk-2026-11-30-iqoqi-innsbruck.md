@@ -16,8 +16,8 @@ section-class: cv-section
 
 - **日期**：2026 年 11 月 30 日（已举行）
 - **时间**：14:00（当地时间）
-- **地点**：[IQOQI 因斯布鲁克](https://www.google.com/maps/search/?api=1&query=IQOQI%20Innsbruck)，Erwin Schrödinger-Saal
-- **邀请人**：Roberto Tricarico
+- **地点**：IQOQI 因斯布鲁克，Erwin Schrödinger-Saal&nbsp;<a class="list-link" href="https://www.google.com/maps/search/?api=1&amp;query=IQOQI%20Innsbruck" title="在 Google 地图中查看地点（新标签页）" aria-label="在 Google 地图中查看地点（新标签页）"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
+- **接待人**：Roberto Tricarico
 - **课题组**：Hannes Pichler 组
 
 ### Slides
@@ -32,8 +32,8 @@ section-class: cv-section
 
 - **Date:** 30 November 2026 (past event)
 - **Time:** 14:00 (local time)
-- **Location:** Erwin Schrödinger-Saal, [IQOQI Innsbruck](https://www.google.com/maps/search/?api=1&query=IQOQI%20Innsbruck)
-- **Invited by:** Roberto Tricarico
+- **Location:** Erwin Schrödinger-Saal, IQOQI Innsbruck&nbsp;<a class="list-link" href="https://www.google.com/maps/search/?api=1&amp;query=IQOQI%20Innsbruck" title="View location on Google Maps (opens in a new tab)" aria-label="View location on Google Maps (opens in a new tab)"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
+- **Hosted by:** Roberto Tricarico
 - **Research group:** Hannes Pichler group
 
 ### Slides
