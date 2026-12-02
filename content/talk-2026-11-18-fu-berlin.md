@@ -14,11 +14,11 @@ section-class: cv-section
 
 ### Magna: simulating magic state factories as cheaply as Clifford circuits
 
-- **日期**：2026 年 11 月 18 日
+- **日期**：2026 年 11 月 18 日（已举行）
 - **时间**：16:00（当地时间）
-- **地点**：柏林自由大学物理楼（Physikgebäude），Arnimallee 14, Berlin
+- **地点**：[柏林自由大学物理楼（Physikgebäude），Arnimallee 14, Berlin](https://www.google.com/maps/search/?api=1&query=Physikgeb%C3%A4ude%2C%20Freie%20Universit%C3%A4t%20Berlin%2C%20Arnimallee%2014%2C%20Berlin)
 - **邀请人**：Boren Gu
-- **访问课题组**：Jens Eisert 组
+- **课题组**：Jens Eisert 组
 
 ### Slides
 
@@ -30,11 +30,11 @@ section-class: cv-section
 
 ### Magna: simulating magic state factories as cheaply as Clifford circuits
 
-- **Date:** 18 November 2026
+- **Date:** 18 November 2026 (past event)
 - **Time:** 16:00 (local time)
-- **Location:** Physics building (Physikgebäude), Freie Universität Berlin, Arnimallee 14, Berlin
-- **Host:** Boren Gu
-- **Research group visited:** Jens Eisert group
+- **Location:** [Physics building (Physikgebäude), Freie Universität Berlin, Arnimallee 14, Berlin](https://www.google.com/maps/search/?api=1&query=Physikgeb%C3%A4ude%2C%20Freie%20Universit%C3%A4t%20Berlin%2C%20Arnimallee%2014%2C%20Berlin)
+- **Invited by:** Boren Gu
+- **Research group:** Jens Eisert group
 
 ### Slides
 

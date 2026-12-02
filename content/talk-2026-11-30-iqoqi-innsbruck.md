@@ -14,11 +14,11 @@ section-class: cv-section
 
 ### Magic state preparation and its classical simulation
 
-- **日期**：2026 年 11 月 30 日
+- **日期**：2026 年 11 月 30 日（已举行）
 - **时间**：14:00（当地时间）
-- **地点**：IQOQI 因斯布鲁克，Erwin Schrödinger-Saal
+- **地点**：[IQOQI 因斯布鲁克](https://www.google.com/maps/search/?api=1&query=IQOQI%20Innsbruck)，Erwin Schrödinger-Saal
 - **邀请人**：Roberto Tricarico
-- **访问课题组**：Hannes Pichler 组
+- **课题组**：Hannes Pichler 组
 
 ### Slides
 
@@ -30,11 +30,11 @@ section-class: cv-section
 
 ### Magic state preparation and its classical simulation
 
-- **Date:** 30 November 2026
+- **Date:** 30 November 2026 (past event)
 - **Time:** 14:00 (local time)
-- **Location:** Erwin Schrödinger-Saal, IQOQI Innsbruck
-- **Host:** Roberto Tricarico
-- **Research group visited:** Hannes Pichler group
+- **Location:** Erwin Schrödinger-Saal, [IQOQI Innsbruck](https://www.google.com/maps/search/?api=1&query=IQOQI%20Innsbruck)
+- **Invited by:** Roberto Tricarico
+- **Research group:** Hannes Pichler group
 
 ### Slides
 
