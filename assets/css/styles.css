@@ -17,7 +17,7 @@
 --background-color: #F0E9D7; /* 宣纸：提高净度，去掉了原版的“脏感”，更护眼 */
 --surface-color: #F7F3E8; /* 云帛：新增容器色，用于卡片或侧边栏，拉开层级 */
 --nav-height: 70px;
---footer-height: 138px;
+--footer-height: 106px;
 }
 
 * {
@@ -770,30 +770,44 @@ main section ul:not([class]) li:last-child {
 
 /* 页脚 */
 footer {
-    background-color: var(--primary-color);
-    color: var(--light-text);
-    padding: 40px 0;
-    min-height: var(--footer-height);
+    background-color: var(--background-color);
+    color: #766B58;
+    padding: 0 0 2rem;
+    font-size: 0.875rem;
+    line-height: 1.6;
 }
 
 .footer-content {
     max-width: 900px;
     margin: 0 auto;
     padding: 0 20px;
-    text-align: left;
+    text-align: center;
 }
 
-.footer-content p { 
-    margin-bottom: 8px; /* 减小段落间距，原为 20px */
-    line-height: 1.4;   /* 减小行高 */
-    opacity: 0.8;
-    color:#fff;
-    font-size: 0.9rem; /* 确保字体稍小 */
+.footer-content p {
+    margin: 0;
+    font: inherit;
+    color: inherit;
 }
 
 .copyright {
-    font-size: 0.9rem;
-    opacity: 0.7;
+    border-top: 1px solid var(--border-color);
+    padding-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+footer a {
+    color: var(--body-text);
+    text-decoration: underline;
+    text-decoration-color: var(--border-color);
+    text-underline-offset: 0.22em;
+}
+
+footer a:hover {
+    color: var(--accent-color);
+    text-decoration-color: currentColor;
 }
 
 /* 响应式设计 */
