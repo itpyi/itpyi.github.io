@@ -17,7 +17,7 @@ section-class: cv-section
 - **日期**：2026 年 11 月 18 日（已举行）
 - **时间**：16:00 CET（UTC+01:00）
 - **地点**：柏林自由大学物理楼（Physikgebäude），Arnimallee 14, Berlin&nbsp;<a class="list-link" href="https://www.google.com/maps/search/?api=1&amp;query=Physikgeb%C3%A4ude%2C%20Freie%20Universit%C3%A4t%20Berlin%2C%20Arnimallee%2014%2C%20Berlin" title="在 Google 地图中查看地点（新标签页）" aria-label="在 Google 地图中查看地点（新标签页）"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
-- **接待人**：Boren Gu
+- **接待人**：顾博仁
 - **课题组**：Jens Eisert 组
 
 ### Slides
