@@ -47,7 +47,7 @@ My main interests today still follow the first thread: magic-state preparation. 
 
 ### [Classical simulation of magic state factories](talk-2026-12-03-tum.html)
 
-慕尼黑工业大学（TUM） · 2026 年 12 月 3 日
+慕尼黑工业大学 · 2026 年 12 月 3 日
 
 ### [Magic state preparation and its classical simulation](talk-2026-11-30-iqoqi-innsbruck.html)
 
@@ -61,7 +61,7 @@ IQOQI 因斯布鲁克 · 2026 年 11 月 30 日
 
 ### [Classical simulation of magic state factories](talk-2026-12-03-tum.html)
 
-Technical University of Munich (TUM) · 3 December 2026
+Technical University of Munich · 3 December 2026
 
 ### [Magic state preparation and its classical simulation](talk-2026-11-30-iqoqi-innsbruck.html)
 
