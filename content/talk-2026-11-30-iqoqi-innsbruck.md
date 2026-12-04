@@ -3,8 +3,8 @@ title:
   zh: "Magic state preparation and its classical simulation"
   en: "Magic state preparation and its classical simulation"
 meta:
-  zh: 王逸飞于2026 年 11 月 30 日在IQOQI 因斯布鲁克所作报告的信息与 Slides。
-  en: Talk details and slides for Wang Yifei's presentation at IQOQI Innsbruck on 30 November 2026.
+  zh: 魔态制备及其经典模拟。IQOQI 因斯布鲁克，2026 年 11 月 30 日。
+  en: Magic state preparation and its classical simulation. IQOQI Innsbruck, 30 November 2026.
 subnav: {zh: 学术报告, en: Talk}
 section-class: cv-section
 ---
@@ -14,7 +14,7 @@ section-class: cv-section
 
 ### Magic state preparation and its classical simulation
 
-- **日期**：2026 年 11 月 30 日（已举行）
+- **日期**：2026 年 11 月 30 日
 - **时间**：14:00 CET（UTC+01:00）
 - **地点**：IQOQI 因斯布鲁克，Erwin Schrödinger-Saal&nbsp;<a class="list-link" href="https://www.google.com/maps/search/?api=1&amp;query=IQOQI%20Innsbruck" title="在 Google 地图中查看地点（新标签页）" aria-label="在 Google 地图中查看地点（新标签页）"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
 - **接待人**：Roberto Tricarico
@@ -30,7 +30,7 @@ section-class: cv-section
 
 ### Magic state preparation and its classical simulation
 
-- **Date:** 30 November 2026 (past event)
+- **Date:** 30 November 2026
 - **Time:** 14:00 CET (UTC+01:00)
 - **Location:** Erwin Schrödinger-Saal, IQOQI Innsbruck&nbsp;<a class="list-link" href="https://www.google.com/maps/search/?api=1&amp;query=IQOQI%20Innsbruck" title="View location on Google Maps (opens in a new tab)" aria-label="View location on Google Maps (opens in a new tab)"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
 - **Hosted by:** Roberto Tricarico
