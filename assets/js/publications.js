@@ -58,10 +58,10 @@
     return '<ol class="pub-list">' + items.map(function (item) {
       var journalName = escapeHtml(item.journal);
       var isArxivPreprint = /^arXiv preprint/i.test(item.journal || '');
-      if (item.journal_url && item.journal && !/^arXiv preprint/i.test(item.journal)) {
-        journalName = '<a class="link-body" href="' + escapeHtml(item.journal_url) + '" target="_blank" rel="noopener">' + journalName + '</a>';
-      }
       var venue = item.journal && !isArxivPreprint ? journalName + (item.volume ? ', ' + escapeHtml(item.volume) : '') + (item.number ? '(' + escapeHtml(item.number) + ')' : '') + (item.pages ? ', ' + escapeHtml(item.pages) : '') + (item.year ? ' (' + escapeHtml(item.year) + ')' : '') : '';
+      if (item.journal_url && venue) {
+        venue = '<a class="link-body" href="' + escapeHtml(item.journal_url) + '" target="_blank" rel="noopener">' + venue + '</a>';
+      }
       var arxiv = item.arxiv ? '<a class="link-body" href="https://arxiv.org/abs/' + encodeURIComponent(item.arxiv) + '" target="_blank" rel="noopener">arXiv:' + escapeHtml(item.arxiv) + '</a>' : '';
       var references = arxiv + (arxiv && venue ? ' | ' : '') + (venue ? '<i>' + venue + '</i>' : '');
       return '<li class="list-item"><span class="list-title">' + escapeHtml(item.title) + '</span><div class="list-meta">' + authors(item.author) + '</div><div class="list-meta">' + references + '</div></li>';
