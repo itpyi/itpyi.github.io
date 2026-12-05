@@ -47,29 +47,29 @@ My main interests today still follow the first thread: magic-state preparation. 
 
 ### [Classical simulation of magic state factories](talk-2026-12-03-tum.html)
 
-慕尼黑工业大学 · 2026 年 12 月 3 日
+2026 年 12 月 3 日 · 慕尼黑工业大学
 
 ### [Magic state preparation and its classical simulation](talk-2026-11-30-iqoqi-innsbruck.html)
 
-IQOQI 因斯布鲁克 · 2026 年 11 月 30 日
+2026 年 11 月 30 日 · IQOQI 因斯布鲁克
 
 ### [Magna: simulating magic state factories as cheaply as Clifford circuits](talk-2026-11-18-fu-berlin.html)
 
-柏林自由大学 · 2026 年 11 月 18 日
+2026 年 11 月 18 日 · 柏林自由大学
 
 <!-- lang:en -->
 
 ### [Classical simulation of magic state factories](talk-2026-12-03-tum.html)
 
-Technical University of Munich · 3 December 2026
+3 December 2026 · Technical University of Munich
 
 ### [Magic state preparation and its classical simulation](talk-2026-11-30-iqoqi-innsbruck.html)
 
-IQOQI Innsbruck · 30 November 2026
+30 November 2026 · IQOQI Innsbruck
 
 ### [Magna: simulating magic state factories as cheaply as Clifford circuits](talk-2026-11-18-fu-berlin.html)
 
-Freie Universität Berlin · 18 November 2026
+18 November 2026 · Freie Universität Berlin
 
 <!-- section {layout: cards, title: {zh: 开源, en: Open Source}} -->
 <!-- lang:zh -->
