@@ -717,10 +717,10 @@ body.homepage-shell {
     color: var(--primary-color);
 }
 
-/* 论文列表：避免默认有序列表序号悬挂到内容区外 */
+/* 论文列表：为有序编号保留缩进，标题与后续信息对齐 */
 .pub-list {
-    list-style: none;
-    padding: 0;
+    list-style: decimal;
+    padding-left: 1.75em;
     margin: 0;
 }
 

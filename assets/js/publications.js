@@ -61,12 +61,10 @@
       if (item.journal_url && item.journal && !/^arXiv preprint/i.test(item.journal)) {
         journalName = '<a class="link-body" href="' + escapeHtml(item.journal_url) + '" target="_blank" rel="noopener">' + journalName + '</a>';
       }
-      if (isArxivPreprint && item.arxiv) {
-        journalName = '<a class="link-body" href="https://arxiv.org/abs/' + encodeURIComponent(item.arxiv) + '" target="_blank" rel="noopener">' + journalName + '</a>';
-      }
-      var venue = journalName + (item.volume ? ', ' + escapeHtml(item.volume) : '') + (item.number ? '(' + escapeHtml(item.number) + ')' : '') + (item.pages ? ', ' + escapeHtml(item.pages) : '') + (item.year ? ' (' + escapeHtml(item.year) + ')' : '');
-      var arxiv = item.arxiv && !isArxivPreprint ? ' · <a class="link-body" href="https://arxiv.org/abs/' + encodeURIComponent(item.arxiv) + '" target="_blank" rel="noopener">arXiv:' + escapeHtml(item.arxiv) + '</a>' : '';
-      return '<li class="list-item"><span class="list-title">' + escapeHtml(item.title) + '</span><div class="list-meta">' + authors(item.author) + ' — <i>' + venue + arxiv + '</i></div></li>';
+      var venue = item.journal && !isArxivPreprint ? journalName + (item.volume ? ', ' + escapeHtml(item.volume) : '') + (item.number ? '(' + escapeHtml(item.number) + ')' : '') + (item.pages ? ', ' + escapeHtml(item.pages) : '') + (item.year ? ' (' + escapeHtml(item.year) + ')' : '') : '';
+      var arxiv = item.arxiv ? '<a class="link-body" href="https://arxiv.org/abs/' + encodeURIComponent(item.arxiv) + '" target="_blank" rel="noopener">arXiv:' + escapeHtml(item.arxiv) + '</a>' : '';
+      var references = arxiv + (arxiv && venue ? ' | ' : '') + (venue ? '<i>' + venue + '</i>' : '');
+      return '<li class="list-item"><span class="list-title">' + escapeHtml(item.title) + '</span><div class="list-meta">' + authors(item.author) + '</div><div class="list-meta">' + references + '</div></li>';
     }).join('') + '</ol>';
   }
 }());
