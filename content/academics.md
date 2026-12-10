@@ -45,6 +45,10 @@ My main interests today still follow the first thread: magic-state preparation. 
 <!-- section {layout: cards, title: {zh: 学术报告, en: Talks}, id: talks} -->
 <!-- lang:zh -->
 
+### [Classical simulation of magic state factories](talk-2026-12-11-inria.html)
+
+2026 年 12 月 11 日 · Inria Paris，COSMIQ
+
 ### [Classical simulation of magic state factories](talk-2026-12-03-tum.html)
 
 2026 年 12 月 3 日 · 慕尼黑工业大学
@@ -58,6 +62,10 @@ My main interests today still follow the first thread: magic-state preparation. 
 2026 年 11 月 18 日 · 柏林自由大学
 
 <!-- lang:en -->
+
+### [Classical simulation of magic state factories](talk-2026-12-11-inria.html)
+
+11 December 2026 · Inria Paris, COSMIQ
 
 ### [Classical simulation of magic state factories](talk-2026-12-03-tum.html)
 
