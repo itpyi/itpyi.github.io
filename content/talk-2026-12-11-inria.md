@@ -32,10 +32,8 @@ and explain how it automatically extracts and exploits the underlying code struc
 
 ### Slides
 
-Slides 正在准备中，上传后可通过以下固定链接访问。
-
-- <a href="assets/talks/2026-12-11-inria/index.html" target="_blank" rel="noopener">HTML（上传后可用）</a>
-- <a href="assets/talks/2026-12-11-inria/slides.pdf" download="slides.pdf">PDF（上传后可下载）</a>
+- <a href="assets/talks/2026-12-11-inria/index.html" target="_blank" rel="noopener">HTML（推荐）</a>
+- <a href="assets/talks/2026-12-11-inria/slides.pdf" download="slides.pdf">PDF（下载）</a>
 
 <!-- lang:en -->
 [Back to talks](academics.html#talks)
@@ -60,7 +58,5 @@ and explain how it automatically extracts and exploits the underlying code struc
 
 ### Slides
 
-Slides are being prepared and will be available at these permanent links once uploaded.
-
-- <a href="assets/talks/2026-12-11-inria/index.html" target="_blank" rel="noopener">HTML (available after upload)</a>
-- <a href="assets/talks/2026-12-11-inria/slides.pdf" download="slides.pdf">PDF (download available after upload)</a>
+- <a href="assets/talks/2026-12-11-inria/index.html" target="_blank" rel="noopener">HTML (recommended)</a>
+- <a href="assets/talks/2026-12-11-inria/slides.pdf" download="slides.pdf">PDF (download)</a>
