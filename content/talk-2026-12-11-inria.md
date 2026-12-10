@@ -15,6 +15,7 @@ section-class: cv-section
 ### Classical simulation of magic state factories
 
 - **日期**：2026 年 12 月 11 日
+- **时间**：15:00 CET（UTC+01:00）
 - **机构**：Inria Paris
 - **接待人**：Michael Vasmer
 - **课题组**：COSMIQ
@@ -41,6 +42,7 @@ and explain how it automatically extracts and exploits the underlying code struc
 ### Classical simulation of magic state factories
 
 - **Date:** 11 December 2026
+- **Time:** 15:00 CET (UTC+01:00)
 - **Institution:** Inria Paris
 - **Hosted by:** Michael Vasmer
 - **Research group:** COSMIQ
