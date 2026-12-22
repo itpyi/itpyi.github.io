@@ -16,7 +16,7 @@ This repository is a static personal website hosted on GitHub Pages at `itpyi.si
 ├── content/                     # one markdown file per page (name = output page name)
 │   ├── index.md                 #   homepage (front matter only; bespoke template)
 │   ├── academics.md  general.md  about.md  education.md
-│   └── booklist.md  opensource.md  research.md
+│   └── opensource.md  research.md
 ├── templates/
 │   ├── pages/page.html          # shared skeleton for all pages except index
 │   ├── pages/index.html         # homepage skeleton
@@ -26,14 +26,13 @@ This repository is a static personal website hosted on GitHub Pages at `itpyi.si
 │   └── site.json                # build configuration only: url, lang_labels, lang_unavailable
 ├── assets/                      # copied verbatim into _site/assets/
 │   ├── css/  js/  images/  fonts/  docs/
-│   ├── data/                    # structured book/publication data:
-│   │   ├── publications.bib     #   publications (client-rendered by assets/js/publications.js)
-│   │   └── books.json           #   book list (client-rendered by assets/js/booklist.js)
+│   ├── data/
+│   │   └── publications.bib     # publications (client-rendered by assets/js/publications.js)
 │   └── partials/subnav.html     # client-side nav template ({{TITLE_ZH}} replaced at runtime)
 └── _site/                       # build output (gitignored; the deployed artifact)
 ```
 
-Page prose, project cards, education timelines and links live in `content/*.md`. Prefer content/format separation over content reuse: repeated content is maintained independently on each page. Only books and publications remain structured data in `assets/data/`; `data/` holds build configuration.
+Page prose, project cards, education timelines and links live in `content/*.md`. Prefer content/format separation over content reuse: repeated content is maintained independently on each page. Publication data lives in `assets/data/`. Build configuration lives in `data/`.
 
 ## Page Format (one markdown file per page)
 
@@ -103,7 +102,7 @@ The build owns the shared `proj-list` / `list-item` and `edu-list` / `edu-item` 
 
 ## Data Files
 
-- `assets/data/publications.bib` and `books.json` — rendered client-side; the build copies them as-is.
+- The build copies `assets/data/publications.bib` as-is for client-side rendering.
 
 ## Language System
 

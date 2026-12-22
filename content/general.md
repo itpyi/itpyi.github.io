@@ -1,8 +1,8 @@
 ---
 title: {zh: 杂览, en: General}
 meta:
-  zh: 揽月阁的完整主页内容，包括研究、开源、阅读与教育。
-  en: The fuller homepage of Vagnius Itpivis, including research, open source, reading, and education.
+  zh: 揽月阁的完整主页内容，包括研究、开源与教育。
+  en: The fuller homepage of Vagnius Itpivis, including research, open source, and education.
 subnav: {zh: 杂览, en: General}
 ---
 <!-- section {title: {zh: 研究, en: Research}, data-section-id: research} -->

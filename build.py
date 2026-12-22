@@ -14,7 +14,7 @@ CommonMark 正文。section/lang 围栏仍由本站处理；HTML 后处理保留
 
  1. 解析命令行参数（--output，默认 _site），清空旧输出目录。
  2. 加载 data/site.json —— 唯一的纯构建期配置（站点 URL、语言显示名）。
-    仅书单与出版物保留在 assets/data/，由浏览器端读取。
+    出版物数据保留在 assets/data/，由浏览器端读取。
     项目、教育经历与链接直接写在各页 Markdown，允许跨页重复内容。
  3. 逐页处理 content/*.md —— **一个页面 = 一个 Markdown 文件**：
       - front matter 是页面元数据（标题、meta、子导航标题、脚本列表、
@@ -43,7 +43,7 @@ CommonMark 正文。section/lang 围栏仍由本站处理；HTML 后处理保留
     到 _site/assets/partials/footer.html —— script.js 仍在浏览器端 fetch 它。
     「最后更新」日期 = content/ data/ templates/ 中最新一次提交的日期
     （git log），无提交记录时用构建当天。
- 7. 静态拷贝 assets/ 整体到 _site/assets/（css/js/字体/图片/PDF/bib/books.json
+ 7. 静态拷贝 assets/ 整体到 _site/assets/（css/js/字体/图片/PDF/bib
     原样不动），并拷入 CNAME 与 Google 验证文件（自定义域名与站长验证依赖它们）。
  8. 生成 robots.txt 与 sitemap.xml（域名取自 site.json 的 url 字段，
     每个页面的 lastmod 用该页内容源的最近提交日期）。
@@ -77,7 +77,7 @@ PARTIALS_DIR = ROOT / "templates" / "partials"
 CONTENT_DIR = ROOT / "content"
 DATA_DIR = ROOT / "data"                    # 纯构建期配置（site.json）
 ASSETS_DIR = ROOT / "assets"
-CONTENT_DATA_DIR = ASSETS_DIR / "data"      # 书单与出版物数据
+CONTENT_DATA_DIR = ASSETS_DIR / "data"      # 出版物数据
 
 VOID_ELEMENTS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
@@ -705,7 +705,7 @@ def main():
         (out / f"{page}.html").write_text(result, encoding="utf-8")
         print(f"  {page}.html")
 
-    # 7. 静态拷贝 assets（含 publications.bib、books.json、subnav.html 原样）
+    # 7. 静态拷贝 assets（含 publications.bib、subnav.html 原样）
     shutil.copytree(ASSETS_DIR, out / "assets", dirs_exist_ok=True)
 
     # 6. 页脚（日期 = content/data/templates 最近一次提交，无提交记录用今天），
